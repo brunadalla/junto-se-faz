@@ -1,10 +1,10 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.tsx'
+import { createRoot } from "react-dom/client"
+import { ChakraProvider } from "@chakra-ui/react"
+import { system } from "./theme/tokens"
+import App from "./App"
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
+createRoot(document.getElementById("root")!).render(
+  <ChakraProvider value={system}>
     <App />
-  </StrictMode>,
+  </ChakraProvider>
 )
