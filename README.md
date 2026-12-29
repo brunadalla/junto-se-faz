@@ -2,6 +2,8 @@
 
 Loja demonstrativa de livros de teatro para o desafio de Front-end Júnior. O objetivo é apresentar um acervo responsivo e exercitar o fluxo de checkout, validações e estados de pagamento sem processar transações reais.
 
+<img width="1265" height="858" alt="image" src="https://github.com/user-attachments/assets/d4b8189a-93e0-434d-9a2e-2647df702f84" />
+
 ## Tecnologias e arquitetura
 
 - React 19, TypeScript e Vite.
