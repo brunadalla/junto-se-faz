@@ -7,6 +7,10 @@ export interface Book {
 
 export type PaymentStatus =
   | "pending"
+  | "approved"
+  | "declined"
+  | "failed"
+  | "cancelled"
   | "demo_success"
   | "demo_declined"
   | "demo_failed"
